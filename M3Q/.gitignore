@@ -1,0 +1,42 @@
+# Unity - fichiers et dossiers générés automatiquement
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Builds locaux
+/[Bb]uild/
+/[Bb]uilds/
+
+# Fichiers générés par les IDE
+/.vs/
+/.idea/
+/.vscode/
+/*.csproj
+/*.sln
+/*.slnx
+/*.unityproj
+/*.user
+/*.userprefs
+/*.suo
+/*.pidb
+/*.booproj
+/*.svd
+/*.opendb
+/*.VC.db
+
+# Rapports de crash et diagnostics
+/sysinfo.txt
+/mono_crash.*
+/crash.dmp
+
+# Fichiers temporaires du système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Les dossiers Assets, Packages et ProjectSettings ainsi que
+# les fichiers .meta doivent rester versionnés.

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8db8059938be57147bf6663e1461706a, type: 3}
+  m_Name: Enemy_Standard
+  m_EditorClassIdentifier: Assembly-CSharp::CEnemyData
+  e_enemyID: 0
+  e_enemyName: aa
+  e_maxHealth: 10
+  e_movementSpeed: 2
+  e_armor: 0
+  e_baseDamage: 2
+  e_attackInterval: 2
+  e_enemyPrefab: {fileID: 0}

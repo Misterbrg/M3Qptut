@@ -28,7 +28,7 @@ public class CEnemy : MonoBehaviour
         // Sinon on renvoie un message d'erreur
         else
         {
-            Debug.LogError("Échec de l'initialisation de l'ennemi : aucune donnée CEnemyData n'a été renseignée.");
+            Debug.LogError($"Échec de l'initialisation de l'ennemi {gameObject.name} : CEnemyData est manquant.", this);
         }
     }
     // Methode qui récéptionne les dégats
@@ -37,7 +37,11 @@ public class CEnemy : MonoBehaviour
     {
         if (damage < 0)
         {
-            Debug.LogError("Échec de la réception des dégâts : la valeur est inférieure à zéro.", this);
+            Debug.LogError($"Échec de la réception des dégâts pour {gameObject.name}: la valeur est inférieure à zéro.", this);
+        }
+        else if ((e_enemyData == null))
+        {
+            Debug.LogError($"Échec de la réception des dégâts pour {gameObject.name}: e_enemyData doit être complet.", this);
         }
         else
         {
@@ -46,6 +50,13 @@ public class CEnemy : MonoBehaviour
 
             // On verifie si les points de vie de décende sous 0
             e_healthPoints = Mathf.Max(0f, e_healthPoints - damageReceived);
+            Debug.Log($"L'ennemie {gameObject.name} prend {e_healthPoints}");
+            
+            // On vériefie sit les PV sont en dessous de 0
+            if (e_isDead())
+            {
+                e_die();
+            }
         }
     }
     public bool e_isDead()
@@ -54,15 +65,15 @@ public class CEnemy : MonoBehaviour
         return e_healthPoints <= 0f;
     }
 
+    private void e_die()
+    {
+        Debug.Log($"L'ennemie {gameObject.name} est mort.", this);
+        Destroy(gameObject);
+    }
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         e_initialize();
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
     }
 }

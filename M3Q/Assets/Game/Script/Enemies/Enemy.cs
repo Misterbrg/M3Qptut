@@ -14,6 +14,10 @@ public class CEnemy : MonoBehaviour
     // Son intervalle entre deux attaques
     protected float e_attackInterval;
 
+    // Getters
+
+    public float MovementSpeed => e_enemyData.MovementSpeed;
+
     // Initialisation des données appartir de e_enemyData
     void e_initialize()
     {
@@ -50,7 +54,7 @@ public class CEnemy : MonoBehaviour
 
             // On verifie si les points de vie de décende sous 0
             e_healthPoints = Mathf.Max(0f, e_healthPoints - damageReceived);
-            Debug.Log($"L'ennemie {gameObject.name} prend {e_healthPoints}");
+            Debug.Log($"L'ennemie {gameObject.name} prend {damageReceived} et à {e_healthPoints}");
             
             // On vériefie sit les PV sont en dessous de 0
             if (e_isDead())

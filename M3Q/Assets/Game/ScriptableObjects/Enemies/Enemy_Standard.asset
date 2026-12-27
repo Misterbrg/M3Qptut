@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CEnemyData
   e_enemyID: 0
   e_enemyName: aa
-  e_maxHealth: 10
+  e_maxHealth: 100
   e_movementSpeed: 2
-  e_armor: 0
+  e_armor: 0.2
   e_baseDamage: 2
   e_attackInterval: 2
-  e_enemyPrefab: {fileID: 0}
+  e_enemyPrefab: {fileID: 8024724894489386276, guid: 744f69dd120ff2245bc934f6e2562276, type: 3}

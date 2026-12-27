@@ -20,6 +20,30 @@ public class CEnemyMovement : MonoBehaviour
     // Si l'ennemie a terminer son parcourts
     private bool e_finalDestination;
 
+    // Controle de déplacement
+    public void e_stopMovement()
+    {
+        // Arrête le déplacement
+        e_activeMovement = false;
+    }
+    public void e_resumeMovement()
+    {
+        // Réactive le déplacement si le chemin est valide et que la desination fianle n'estn pas attiente
+        if ((e_enemy != null && e_path != null && e_path.isValid() && e_path.isValidIndex(e_currentWaypointIndex) && !e_finalDestination))
+        {
+            e_activeMovement = true;
+        }
+        else
+        {
+            Debug.LogError($"Échec de la reprise du déplacement de l'ennemi {gameObject.name} : e_path est incohérent.", this);
+            return;
+        }
+    }
+    public bool e_hasReachedDestination()
+    {
+        return e_finalDestination;
+    }
+
     void Start()
     {
         // On initalise l'enemie on le récupérent depuis sont l'ennemie

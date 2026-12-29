@@ -44,6 +44,5 @@ public class CTowerData : ScriptableObject
     public float BaseDamage => t_baseDamage;
     public float BaseRange => t_baseRange;
     public float BaseAttackInterval => t_baseAttackInterval;
-    public GameObject BasePrefab => e_enemyPrefab;
-}
+    public GameObject BasePrefab => t_towerPrefab;
 }

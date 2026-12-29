@@ -14,8 +14,8 @@ public class CEnemyData : ScriptableObject
 
     [Header("Caracteristique de l'ennemi")]
 
-    // Vie maximale de l'ennemie
-    [Tooltip("Vie max de l'ennemi")]
+    // Vie de l'ennemie
+    [Tooltip("Vie de l'ennemi")]
     [Min(1f)]
     [SerializeField] private float e_maxHealth;
 
